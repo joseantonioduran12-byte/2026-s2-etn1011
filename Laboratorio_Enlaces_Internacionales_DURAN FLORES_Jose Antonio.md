@@ -1,8 +1,8 @@
 # Laboratorio práctico — Enlaces Internacionales de Internet en Bolivia
 
-**Estudiante:** Antonio *(renombrar archivo con Apellido_Nombre antes de entregar)*  
+**Estudiante:** DURAN FLROES Jose Antonio*  
 **Materia:** ETN-1011 — Laboratorio 03  
-**Fechas de consulta y captura:** `13/11/2026` (mapas UIT/TeleGeography, BGP.Tools y LACNIC RDAP), `04/12/2026` (conectividad BGP y prefijos de ENTEL, AXS y COMTECO) y `11/12/2026` (consultas DNS, `ping`, RIPEstat, PeeringDB y ATT).
+**Fechas de consulta y captura:** `13/11/2026` (mapas UIT/TeleGeography, BGP.Tools y LACNIC RDAP), (conectividad BGP y prefijos de ENTEL, AXS y COMTECO) y `11/12/2026` (consultas DNS, `ping`, RIPEstat, PeeringDB y ATT).
 
 ---
 
